@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "revision": 435,
+  "revision": 439,
   "files": {
     "sequence-000000-0000.sql": "2b28317d75f2dcefe07be2904945e40e211de5593d2e574de1f5257014104ce8",
     "impact-000000-0000.sql": "f6cc2f32ac324be61fe098b4db3460fd5567436a15cd53169f1bf481ef7d920d",
@@ -147,7 +147,7 @@
     "changes-00000003-0000.sql": "83eaa2774d014dee3e163869adcd8da777f012e1ff1dfe92a05cb78d4bbb97f6",
     "changes-00000004-0000.sql": "b29fd79dfb398c1647e0c4606405326a9814298e1c3ef70a2da8e872dd362b03",
     "changes-00000005-0000.sql": "3fda8f7fd834b6223cc7c6d62a47084c3478e9c864e159332ef48c8d26a5bbc1",
-    "changes-00000006-0000.sql": "cdf4a1c62c29fb2a28fb3cccc6ef8e88122edcd45bc126f2cfa61e6acae8ee45"
+    "changes-00000006-0000.sql": "f80f2473ea2e6bf63ab00eb9215e8cefd2b68da3a745d3cf108618084cf0c70d"
   },
-  "logical": "ea679cd619f52253f37da34d6f7c4ce1abe7add2f60a23e5df1f08b23a6c758e"
+  "logical": "51438b1e121c3948cfb1b5a08ce172069a3007a783f500933797c52ae13f0c7e"
 }
